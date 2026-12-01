@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference these GPU numerical precision kernels or benchmarks, please cite them using the metadata below."
+title: "Scientia Finita - Physics: Mixed-Precision GPU Stencils, Iterative Refinement, and Fused Int4 Tensor-Core Kernels"
+type: software
+authors:
+  - family-names: "Karadavut"
+    given-names: "Zuhal"
+    orcid: "https://orcid.org/0009-0008-0228-3282"
+    website: "https://zuhalsicimkaradavut.com"
+repository-code: "https://github.com/Scientia-finita/physics"
+url: "https://scientia-finita.github.io"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-01"
+keywords:
+  - cuda
+  - pytorch
+  - mixed-precision
+  - quantization
+  - int4
+  - conjugate-gradient
+  - numerical-analysis

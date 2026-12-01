@@ -1,0 +1,30 @@
+{
+  "title": "Scientia Finita - Physics: Mixed-Precision GPU Stencils, Iterative Refinement, and Fused Int4 Tensor-Core Kernels",
+  "description": "Verified numerical precision suite across three NVIDIA GPU generations (NVIDIA L4 24GB Ada, Tesla T4 16GB Turing, RTX 3050 Ampere): delta-state climate diffusion eliminating 100% update underflow dead zones, mixed-precision fp64+fp32 iterative-refinement Conjugate Gradient (1.76x-2.69x faster at 2.4e-11 relative error), and fused int4 Llama-70B FFN GEMV reaching 251.14 GB/s (83.7% peak DRAM, 3.69x over fp16 cuBLAS) on NVIDIA L4.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "creators": [
+    {
+      "name": "Karadavut, Zuhal",
+      "orcid": "0009-0008-0228-3282"
+    }
+  ],
+  "keywords": [
+    "CUDA",
+    "PyTorch",
+    "mixed precision",
+    "int4 quantization",
+    "Llama-70B",
+    "Conjugate Gradient",
+    "numerical stability"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://scientia-finita.github.io",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}

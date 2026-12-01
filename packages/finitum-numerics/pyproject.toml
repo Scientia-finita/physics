@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "finitum-numerics"
+version = "0.1.0"
+description = "Multi-regime finitary physics solvers, mixed-precision defect correction, dimensionless neural surrogates, and GPU roofline kernels."
+requires-python = ">=3.13"
+license = { text = "MIT" }
+dependencies = [
+    "finitum-core",
+    "numpy>=2.2",
+]
+
+[project.optional-dependencies]
+scipy = ["scipy>=1.15"]
+torch = ["torch>=2.10"]
+jax = ["jax>=0.8"]
+warp = ["warp-lang>=1.10"]
+quantum = ["qiskit>=2.0"]
+
+[tool.uv.sources]
+finitum-core = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/finitum_numerics"]

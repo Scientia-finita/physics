@@ -1,0 +1,32 @@
+{
+  "provenance": {
+    "schema_version": "1.0",
+    "generator": "scripts/cloud_bench.py",
+    "hardware_tier": "cuda-sm86",
+    "lean_certificates": [
+      {
+        "module": "Finitum.Precision",
+        "theorem": "roundStep_stagnation_deadzone",
+        "uses_classical_choice": false
+      }
+    ],
+    "payload_sha256": "db013991b208a7279609b5f91b8f456f04d15b6d4b3ec8288e01b7b7414942a3"
+  },
+  "payload": {
+    "backend": "pytorch-cuda",
+    "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": "8.6",
+    "sm_count": 16,
+    "total_vram_mb": 4095.5,
+    "torch_version": "2.12.0+cu130",
+    "cuda_version": "13.0",
+    "grid_size": 1024,
+    "iterations": 200,
+    "fp64_elapsed_ms": 284.3324,
+    "naive_fp32_elapsed_ms": 148.3456,
+    "shifted_fp32_elapsed_ms": 149.6269,
+    "shifted_fp32_speedup_over_fp64": 1.900276,
+    "naive_fp32_rel_error": 1.0,
+    "shifted_fp32_rel_error": 1e-06
+  }
+}

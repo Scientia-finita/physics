@@ -1,4 +1,4 @@
-""":mod:`finitum_numerics` — Finitary physical solvers, mixed-precision defect correction,
+""":mod:`finitum_numerics`: Finitary physical solvers, mixed-precision defect correction,
 dimensionless Buckingham-Pi surrogates, Angular Spectrum wave optics, survival-free fade
 forecasting, commuting gate cancellation, and CUDA GPU roofline benchmarks.
 """

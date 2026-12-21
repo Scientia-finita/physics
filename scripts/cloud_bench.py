@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """One-command multi-GPU benchmark runner for local RTX 3050 and Colab L4 / A100.
 
 Run locally or on Google Colab (nubabanu43 A100 80GB / L4 24GB):

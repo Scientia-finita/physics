@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Prospective survival-free Li-ion fade forecasting and commuting gate cancellation.
 
 Combines nonparametric Sen-Kendall median-slope capacity-fade forecasting on measured

@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """:mod:`finitum_numerics`: Finitary physical solvers, mixed-precision defect correction,
 dimensionless Buckingham-Pi surrogates, Angular Spectrum wave optics, survival-free fade
 forecasting, commuting gate cancellation, and CUDA GPU roofline benchmarks.

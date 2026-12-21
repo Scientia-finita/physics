@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Self-contained datacenter CUDA benchmark for ``colab run --gpu A100/H100/L4``.
 
 Runs without local workspace imports on any CUDA VM with ``numpy`` and ``torch``:

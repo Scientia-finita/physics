@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Verification suite for :mod:`finitum_numerics` and ``results/numerics_physics.json``."""
 
 from __future__ import annotations

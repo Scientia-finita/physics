@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Measured room-temperature discharge capacity trajectories from NASA PCoE dataset.
 
 Source: B. Saha and K. Goebel (2007), "Battery Data Set", NASA Prognostics Center

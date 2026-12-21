@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you reference these GPU numerical precision kernels or benchmarks, please cite them using the metadata below."
-title: "Scientia Finita - Physics: Mixed-Precision GPU Stencils, Iterative Refinement, and Fused Int4 Tensor-Core Kernels"
+message: "If you reference these numerical physics solvers or GPU precision benchmarks, please cite them using the metadata below."
+title: "Scientia Finita - Physics: Shifted-Precision GPU Stencils, Mixed-Precision Krylov Defect Correction, and Exact Rational Buckingham-Pi Surrogates"
 type: software
 authors:
   - family-names: "Karadavut"
@@ -12,14 +12,15 @@ authors:
     website: "https://github.com/nubabanu"
 repository-code: "https://github.com/Scientia-finita/physics"
 url: "https://scientia-finita.github.io"
-license: "MIT"
-version: "1.0.0"
-date-released: "2026-12-01"
+doi: "10.5281/zenodo.24733979"
+license: "Apache-2.0"
+version: "1.2.0"
+date-released: "2026-12-21"
 keywords:
   - cuda
-  - pytorch
   - mixed-precision
-  - quantization
-  - int4
   - conjugate-gradient
+  - dimensional-analysis
+  - scientific-machine-learning
+  - wave-optics
   - numerical-analysis

@@ -5,9 +5,9 @@ build-backend = "hatchling.build"
 [project]
 name = "finitum-numerics"
 version = "0.1.0"
-description = "Multi-regime finitary physics solvers, mixed-precision defect correction, dimensionless neural surrogates, and GPU roofline kernels."
+description = "Multi-regime finitary physics solvers, shifted-origin stencils, mixed-precision Krylov defect correction, dimensionless Buckingham-Pi surrogates, and wave optics."
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = [
     "finitum-core",
     "numpy>=2.2",

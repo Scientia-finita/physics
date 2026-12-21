@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """End-to-end physics numerics benchmark runner and PyTorch CUDA roofline harness.
 
 Executes all four finitary physics & precision suites plus optional PyTorch CUDA

@@ -1,10 +1,10 @@
 {
-  "title": "Scientia Finita - Physics: Mixed-Precision GPU Stencils, Iterative Refinement, and Fused Int4 Tensor-Core Kernels",
-  "description": "Verified numerical precision suite across three NVIDIA GPU generations (NVIDIA L4 24GB Ada, Tesla T4 16GB Turing, RTX 3050 Ampere): delta-state climate diffusion eliminating 100% update underflow dead zones, mixed-precision fp64+fp32 iterative-refinement Conjugate Gradient (1.76x-2.69x faster at 2.4e-11 relative error), and fused int4 Llama-70B FFN GEMV reaching 251.14 GB/s (83.7% peak DRAM, 3.69x over fp16 cuBLAS) on NVIDIA L4.",
+  "title": "Scientia Finita - Physics: Shifted-Precision GPU Stencils, Mixed-Precision Krylov Defect Correction, and Exact Rational Buckingham-Pi Surrogates",
+  "description": "Verified numerical physics suite across three NVIDIA GPU generations (NVIDIA L4 24GB Ada, Tesla T4 16GB Turing, RTX 3050 Ampere): perturbation-shifted climate and thermal stencils eliminating sub-ULP float32 deadzones, 1-sweep mixed-precision fp64/fp32 Conjugate Gradient defect correction (2.37e-11 relative error), exact rational Buckingham-Pi thermal scaling surrogates (0.035% vs 263.3% thick-wall OOD error, 0 Second-Law reversals), and Parseval-conserving Angular Spectrum coronagraph wave optics.",
   "upload_type": "software",
-  "license": "MIT",
-  "version": "1.0.0",
-  "publication_date": "2026-12-01",
+  "license": "Apache-2.0",
+  "version": "1.2.0",
+  "publication_date": "2026-12-21",
   "creators": [
     {
       "name": "Karadavut, Zuhal",
@@ -16,14 +16,19 @@
   ],
   "keywords": [
     "CUDA",
-    "PyTorch",
     "mixed precision",
-    "int4 quantization",
-    "Llama-70B",
     "Conjugate Gradient",
+    "Buckingham Pi",
+    "scientific machine learning",
+    "wave optics",
     "numerical stability"
   ],
   "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24733979",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
     {
       "identifier": "https://scientia-finita.github.io",
       "relation": "isPartOf",

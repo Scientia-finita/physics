@@ -1,10 +1,10 @@
 [project]
 name = "scientia-finita-physics"
 version = "0.1.0"
-description = "Finite-precision GPU physics, mixed-precision defect correction, dimensionless Buckingham-Pi surrogates, custom CUDA INT4 kernels, and differentiable wave optics."
+description = "Finite-precision GPU physics, shifted-coordinate stencils, mixed-precision Krylov defect correction, exact rational Buckingham-Pi surrogates, and differentiable wave optics."
 readme = "README.md"
 requires-python = ">=3.13"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 authors = [
     { name = "Zuhal Karadavut", email = "94466074+zuhalsicim@users.noreply.github.com" },
 ]

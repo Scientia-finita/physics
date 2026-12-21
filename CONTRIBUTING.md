@@ -1,44 +1,35 @@
-# Contributing to Scientia Finita Physics
+# Contributing to `Scientia-finita/physics`
 
-Thank you for your interest in contributing to `scientia-finita-physics` (`finitum-core` and `finitum-numerics`). We welcome bug reports, reproducible hardware benchmarks, numerical precision test cases, and pull requests.
+Thank you for contributing to `scientia-finita-physics` (`finitum-core` and `finitum-numerics`). Bug reports, numerical edge cases, and reproducible GPU profiles are welcome.
 
-## Setting Up a Local Development Environment
+## Local Development Setup
 
-This repository uses [`uv`](https://docs.astral.sh/uv/) with Python 3.13+.
+Requires Python `>= 3.13` and [`uv`](https://docs.astral.sh/uv/):
 
-```bash
+```sh
 git clone https://github.com/Scientia-finita/physics.git
 cd physics
-uv sync
+uv sync --frozen
 ```
 
-## Running Tests and Quality Gates
+## Quality Gates Before Submitting a Pull Request
 
-Every pull request must pass the full automated verification suite before merge:
+Every pull request must pass all checks below:
 
-```bash
-uv run ruff check .
-uv run ruff format --check .
-uv run mypy --strict packages scripts tests
-uv run vulture packages scripts --min-confidence 80
+```sh
+uv run ruff check
+uv run ruff format --check
+uv run mypy packages scripts tests
+uv run vulture
 uv run lint-imports
 uv run pytest
 uv run python scripts/verify_all.py
+uv run python scripts/check_spdx.py
 ```
 
-## Reporting Issues
+## Mandatory Standards
 
-Please open an issue on [GitHub Issues](https://github.com/Scientia-finita/physics/issues) including:
-1. Your operating system, Python version, and GPU/CPU model (if reporting a numerical or performance discrepancy).
-2. Minimal steps or a self-contained snippet reproducing the behavior.
-3. Expected invariant vs. observed output.
-
-## Pull Request Guidelines
-
-- Keep `finitum-core` purely algebraic and dependency-free beyond the Python standard library (`fractions`, `dataclasses`, `typing`).
-- Never weaken numerical assertions or error tolerances to hide precision drift; document exact IEEE-754 bounds instead.
-- If generative AI tools assist in drafting code or tests, disclose their usage in the PR description and verify all claims deterministically.
-
-## License
-
-By contributing to this repository, you agree that your contributions will be licensed under the [MIT License](LICENSE).
+1. **Layer separation:** `finitum_core` must remain pure Python standard library (`0` external dependencies). Keep array and GPU routines inside `finitum_numerics` or `scripts/`.
+2. **Modularity (< 700 lines):** Keep individual `.py` modules under 700 lines and functions within the `ruff` McCabe complexity limit (`max-complexity = 10`).
+3. **SPDX and LF hygiene:** Every `.py` file must begin with the two-line `Apache-2.0` copyright and SPDX header and use LF (`\n`) line endings.
+4. **Provenance integrity:** Do not hand-edit numeric fields inside `results/*.json`; regenerate artifacts through deterministic scripts so `scripts/verify_all.py` confirms exact SHA-256 payload digests.

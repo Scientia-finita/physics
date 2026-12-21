@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Mixed-precision PDE stencil & Krylov dynamics across macroscopic thermal offsets.
 
 Demonstrates IEEE-754 half-ULP stagnation when evolving small physical perturbations

@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Self-contained Google Cloud TPU (v6e Trillium / v5e) JAX precision benchmark.
 
 Runs via ``colab run --tpu V6E1`` on standard Colab TPU runtimes (``jax`` + ``numpy``):

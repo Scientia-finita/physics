@@ -1,3 +1,6 @@
+# Copyright 2026 Zuhal Karadavut
+# SPDX-License-Identifier: Apache-2.0
+
 """Band-limited 2D Angular Spectrum wave optics and finite-bit coronagraph design.
 
 Implements cancellation-free scalar Helmholtz Angular Spectrum propagation conserving
